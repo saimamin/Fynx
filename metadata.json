@@ -1,0 +1,8 @@
+{
+  "name": "FYNX Agency",
+  "description": "Premium graphic design agency website with integrated AI creative tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
